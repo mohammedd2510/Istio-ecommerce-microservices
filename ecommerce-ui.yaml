@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: ecommerce-ui
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: ecommerce-ui
         version: v1
+        tier: backend
     spec:
       containers:
       - name: ecommerce-ui

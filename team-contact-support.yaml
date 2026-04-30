@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: contact-support-team
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: contact-support-team
         version: v1
+        tier: backend
     spec:
       containers:
       - name: contact-support-team

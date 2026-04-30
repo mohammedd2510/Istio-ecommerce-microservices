@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: product-inventory
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: product-inventory
         version: v1
+        tier: backend
     spec:
       containers:
       - name: product-inventory

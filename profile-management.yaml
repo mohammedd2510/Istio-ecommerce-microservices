@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: profile-management
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: profile-management
         version: v1
+        tier: backend
     spec:
       containers:
       - name: profile-management

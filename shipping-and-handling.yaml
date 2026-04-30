@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: shipping-and-handling
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: shipping-and-handling
         version: v1
+        tier: backend
     spec:
       containers:
       - name: shipping-and-handling

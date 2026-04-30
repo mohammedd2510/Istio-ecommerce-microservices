@@ -9,11 +9,13 @@ spec:
     matchLabels:
       app: order-management
       version: v1
+      tier: backend
   template:
     metadata:
       labels:
         app: order-management
         version: v1
+        tier: backend
     spec:
       containers:
       - name: order-management
